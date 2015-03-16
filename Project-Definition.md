@@ -2,7 +2,7 @@
 * To have a customized weather app that will beat other apps that are currently available.
 
 # What is going to be different about *your* weather site/app?
-* Simple. When I use the weather app on my IPhone all I look at is the temperature and that's all. I originally was going to do a Christmas theme but I think I bit off a little bit more than I could chew and for myself I want something simple.
+* Simple. When I use the weather app on my iphone all I look at is the temperature and that's all. I originally was going to do a Christmas theme but I think I bit off a little bit more than I could chew and for myself I want something simple. I am not a huge fan on icons because most of the time (at least on my iphone) they are not accurate. It could say that the temperature is warm but in reality conditions are the opposite such as it is raining.
 
 # Research. Find other weather site/apps/channels, etc. **not** listed
 ![](http://www.technologytell.com/gadgets/files/2012/06/minimeteo-for-ipad-03.jpeg)
